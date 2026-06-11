@@ -1,0 +1,43 @@
+{
+  "fit_date": "2026-06-09",
+  "ticker": "SPY",
+  "n_states": 3,
+  "covariance_type": "full",
+  "n_features": 2,
+  "feature_names": [
+    "log_return",
+    "realised_vol"
+  ],
+  "training_bar_count": 1993,
+  "holdout_bar_count": 499,
+  "train_ll_per_bar": -1.4531203002292719,
+  "holdout_ll_per_bar": -1.3583008888765453,
+  "state_occupation": [
+    0.520822880080281,
+    0.35474159558454593,
+    0.1244355243351731
+  ],
+  "transition_diagonal": [
+    0.9842308947196056,
+    0.9665719446994168,
+    0.9713126061562163
+  ],
+  "avg_durations_days": [
+    63.41513879314952,
+    29.914991793810767,
+    34.858516791224325
+  ],
+  "bhattacharyya_distances": {
+    "S0_S1": 1.3376626094316904,
+    "S0_S2": 1.6701129938312498,
+    "S1_S2": 0.8537318314665487
+  },
+  "bull_positive_return_frac": 0.5202312138728323,
+  "warnings_fired": [
+    "State 0 (Bull) avg duration=63.4 days outside expected [20, 40] days.",
+    "State 2 (Bear) avg duration=34.9 days outside expected [8, 15] days.",
+    "S0\u2194S2 (Bull\u2194Bear): Bhattacharyya distance=1.6701 < S0_S2_BD_FLOOR=2.0 \u2014 fundamental bull/bear separation not found. Expected > 3.0 on SPY daily over 10 years.",
+    "States 1 (Sideways) and 2 (Bear): Bhattacharyya distance=0.8537 < BHATTACHARYYA_FLOOR=1.0 \u2014 states not well separated.",
+    "State 0 (Bull) positive return fraction=0.520 < 0.55 \u2014 Bull state is not capturing genuine uptrends."
+  ]
+}
